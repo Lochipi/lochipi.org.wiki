@@ -1,1 +1,0 @@
-A short, simple look at watchpoints in WebKit/JavaScriptCore. I explain what they do, how they help the engine stay fast, and what haveABadTime means when the engine has to take a slower path. I came across this while fixing a bug in WebKit. Read more in my Wiki. (Coming soon)
